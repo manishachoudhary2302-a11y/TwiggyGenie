@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twiggy Genie - AI Food Ordering</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+  <div class="shell">
+
+    <header>
+      <div class="brand">🍜 Twiggy <b>Genie</b></div>
+      <span>Food ordering, powered by AI</span>
+    </header>
+
+    <main>
+
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <div>
+          <p class="eyebrow">YOUR PERSONAL FOOD GENIE</p>
+
+          <h1>
+            Cravings, meet<br>
+            <em>intelligence.</em>
+          </h1>
+
+          <p>
+            Tell Genie what you love. It finds food that fits
+            your taste, budget and dietary needs.
+          </p>
+        </div>
+
+        <div class="orb">✦</div>
+      </section>
+
+
+      <!-- AUTHENTICATION SECTION -->
+      <section id="auth" class="panel auth">
+
+        <h2>Welcome to Twiggy</h2>
+
+        <p class="hint">
+          Create your account and start chatting with Genie.
+        </p>
+
+        <input
+          id="name"
+          type="text"
+          placeholder="Your full name"
+          autocomplete="name"
+        >
+
+        <input
+          id="email"
+          type="email"
+          placeholder="Email address"
+          autocomplete="email"
+        >
+
+        <input
+          id="password"
+          type="password"
+          placeholder="Password (minimum 8 characters)"
+          autocomplete="current-password"
+        >
+
+        <div class="actions">
+
+          <button id="signup">
+            Create account
+          </button>
+
+          <button id="login" class="secondary">
+            Log in
+          </button>
+
+        </div>
+
+        <small>
+          Your food preferences will be selected during chat.
+        </small>
+
+      </section>
+
+
+      <!-- MAIN APPLICATION -->
+      <section id="app" hidden>
+
+        <div class="layout">
+
+          <!-- GENIE CHAT -->
+          <div class="panel chat">
+
+            <div class="sectionhead">
+
+              <div>
+                <p class="eyebrow">GENIE ASSISTANT</p>
+                <h2>What are you craving?</h2>
+              </div>
+
+              <span class="live">● READY</span>
+
+            </div>
+
+
+            <div id="messages" class="messages">
+
+              <div class="bubble bot">
+                Hi! I'm Genie. Welcome to Twiggy!
+
+                Tell me what you feel like eating today.
+                I'll help you find the perfect food.
+              </div>
+
+            </div>
+
+
+            <div class="composer">
+
+              <input
+                id="prompt"
+                type="text"
+                placeholder="Ask Genie for something delicious..."
+              >
+
+              <button id="send">
+                Send ↑
+              </button>
+
+            </div>
+
+            <p class="hint">
+              Genie helps you discover food according to
+              your current mood and preferences.
+            </p>
+
+          </div>
+
+
+          <!-- CART -->
+          <aside class="panel cart">
+
+            <p class="eyebrow">YOUR ORDER</p>
+
+            <h2>
+              Cart
+              <span id="count">0</span>
+            </h2>
+
+            <div id="cartitems">
+              Your cart is empty.
+            </div>
+
+            <div class="total">
+
+              <span>Total</span>
+
+              <b id="total">₹0</b>
+
+            </div>
+
+            <button id="preview" class="wide">
+              Preview order
+            </button>
+
+            <div
+              id="confirmation"
+              class="confirm"
+              hidden>
+            </div>
+
+          </aside>
+
+        </div>
+
+
+        <!-- RESTAURANTS -->
+        <section class="panel browse">
+
+          <div class="sectionhead">
+
+            <div>
+              <p class="eyebrow">EXPLORE</p>
+              <h2>Open restaurants</h2>
+            </div>
+
+            <button id="refresh" class="secondary">
+              Refresh
+            </button>
+
+          </div>
+
+          <div id="restaurants" class="cards"></div>
+
+        </section>
+
+      </section>
+
+    </main>
+
+
+    <footer>
+      TWIGGY GENIE · MCP-POWERED AI FOOD COMMERCE
+    </footer>
+
+  </div>
+
+  <script src="/app.js"></script>
+
+</body>
+</html>

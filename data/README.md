@@ -1,0 +1,1 @@
+The catalog.json, restaurants.csv and dishes.csv are deterministic synthetic seed data created to satisfy the required local schema and row counts. Replace with official competition data when downloaded.

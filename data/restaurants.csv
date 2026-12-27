@@ -1,0 +1,121 @@
+id,name,cuisine,city,rating,avgPrepMinutes,isOpen
+r001,Meghana's Kitchen,North Indian,Bengaluru,3.5,15,false
+r002,Spice Route,South Indian,Mumbai,3.6,16,true
+r003,Green Bowl,Chinese,Delhi,3.7,17,true
+r004,Urban Tadka,Italian,Hyderabad,3.8,18,true
+r005,Dosa Corner,Street Food,Pune,3.9,19,true
+r006,Wok Express,Bengali,Chennai,4,20,true
+r007,The Curry Leaf,Punjabi,Bengaluru,4.1,21,true
+r008,Paneer Palace,Continental,Mumbai,4.2,22,true
+r009,Biryani House,North Indian,Delhi,4.3,23,true
+r010,Cafe Juniper,South Indian,Hyderabad,4.4,24,true
+r011,Masala Junction,Chinese,Pune,4.5,25,true
+r012,Little Italy,Italian,Chennai,4.6,26,true
+r013,Meghana's Kitchen 2,Street Food,Bengaluru,4.7,27,true
+r014,Spice Route 2,Bengali,Mumbai,4.8,28,true
+r015,Green Bowl 2,Punjabi,Delhi,4.9,29,true
+r016,Urban Tadka 2,Continental,Hyderabad,3.5,30,true
+r017,Dosa Corner 2,North Indian,Pune,3.6,31,true
+r018,Wok Express 2,South Indian,Chennai,3.7,32,false
+r019,The Curry Leaf 2,Chinese,Bengaluru,3.8,33,true
+r020,Paneer Palace 2,Italian,Mumbai,3.9,34,true
+r021,Biryani House 2,Street Food,Delhi,4,35,true
+r022,Cafe Juniper 2,Bengali,Hyderabad,4.1,15,true
+r023,Masala Junction 2,Punjabi,Pune,4.2,16,true
+r024,Little Italy 2,Continental,Chennai,4.3,17,true
+r025,Meghana's Kitchen 3,North Indian,Bengaluru,4.4,18,true
+r026,Spice Route 3,South Indian,Mumbai,4.5,19,true
+r027,Green Bowl 3,Chinese,Delhi,4.6,20,true
+r028,Urban Tadka 3,Italian,Hyderabad,4.7,21,true
+r029,Dosa Corner 3,Street Food,Pune,4.8,22,true
+r030,Wok Express 3,Bengali,Chennai,4.9,23,true
+r031,The Curry Leaf 3,Punjabi,Bengaluru,3.5,24,true
+r032,Paneer Palace 3,Continental,Mumbai,3.6,25,true
+r033,Biryani House 3,North Indian,Delhi,3.7,26,true
+r034,Cafe Juniper 3,South Indian,Hyderabad,3.8,27,true
+r035,Masala Junction 3,Chinese,Pune,3.9,28,false
+r036,Little Italy 3,Italian,Chennai,4,29,true
+r037,Meghana's Kitchen 4,Street Food,Bengaluru,4.1,30,true
+r038,Spice Route 4,Bengali,Mumbai,4.2,31,true
+r039,Green Bowl 4,Punjabi,Delhi,4.3,32,true
+r040,Urban Tadka 4,Continental,Hyderabad,4.4,33,true
+r041,Dosa Corner 4,North Indian,Pune,4.5,34,true
+r042,Wok Express 4,South Indian,Chennai,4.6,35,true
+r043,The Curry Leaf 4,Chinese,Bengaluru,4.7,15,true
+r044,Paneer Palace 4,Italian,Mumbai,4.8,16,true
+r045,Biryani House 4,Street Food,Delhi,4.9,17,true
+r046,Cafe Juniper 4,Bengali,Hyderabad,3.5,18,true
+r047,Masala Junction 4,Punjabi,Pune,3.6,19,true
+r048,Little Italy 4,Continental,Chennai,3.7,20,true
+r049,Meghana's Kitchen 5,North Indian,Bengaluru,3.8,21,true
+r050,Spice Route 5,South Indian,Mumbai,3.9,22,true
+r051,Green Bowl 5,Chinese,Delhi,4,23,true
+r052,Urban Tadka 5,Italian,Hyderabad,4.1,24,false
+r053,Dosa Corner 5,Street Food,Pune,4.2,25,true
+r054,Wok Express 5,Bengali,Chennai,4.3,26,true
+r055,The Curry Leaf 5,Punjabi,Bengaluru,4.4,27,true
+r056,Paneer Palace 5,Continental,Mumbai,4.5,28,true
+r057,Biryani House 5,North Indian,Delhi,4.6,29,true
+r058,Cafe Juniper 5,South Indian,Hyderabad,4.7,30,true
+r059,Masala Junction 5,Chinese,Pune,4.8,31,true
+r060,Little Italy 5,Italian,Chennai,4.9,32,true
+r061,Meghana's Kitchen 6,Street Food,Bengaluru,3.5,33,true
+r062,Spice Route 6,Bengali,Mumbai,3.6,34,true
+r063,Green Bowl 6,Punjabi,Delhi,3.7,35,true
+r064,Urban Tadka 6,Continental,Hyderabad,3.8,15,true
+r065,Dosa Corner 6,North Indian,Pune,3.9,16,true
+r066,Wok Express 6,South Indian,Chennai,4,17,true
+r067,The Curry Leaf 6,Chinese,Bengaluru,4.1,18,true
+r068,Paneer Palace 6,Italian,Mumbai,4.2,19,true
+r069,Biryani House 6,Street Food,Delhi,4.3,20,false
+r070,Cafe Juniper 6,Bengali,Hyderabad,4.4,21,true
+r071,Masala Junction 6,Punjabi,Pune,4.5,22,true
+r072,Little Italy 6,Continental,Chennai,4.6,23,true
+r073,Meghana's Kitchen 7,North Indian,Bengaluru,4.7,24,true
+r074,Spice Route 7,South Indian,Mumbai,4.8,25,true
+r075,Green Bowl 7,Chinese,Delhi,4.9,26,true
+r076,Urban Tadka 7,Italian,Hyderabad,3.5,27,true
+r077,Dosa Corner 7,Street Food,Pune,3.6,28,true
+r078,Wok Express 7,Bengali,Chennai,3.7,29,true
+r079,The Curry Leaf 7,Punjabi,Bengaluru,3.8,30,true
+r080,Paneer Palace 7,Continental,Mumbai,3.9,31,true
+r081,Biryani House 7,North Indian,Delhi,4,32,true
+r082,Cafe Juniper 7,South Indian,Hyderabad,4.1,33,true
+r083,Masala Junction 7,Chinese,Pune,4.2,34,true
+r084,Little Italy 7,Italian,Chennai,4.3,35,true
+r085,Meghana's Kitchen 8,Street Food,Bengaluru,4.4,15,true
+r086,Spice Route 8,Bengali,Mumbai,4.5,16,false
+r087,Green Bowl 8,Punjabi,Delhi,4.6,17,true
+r088,Urban Tadka 8,Continental,Hyderabad,4.7,18,true
+r089,Dosa Corner 8,North Indian,Pune,4.8,19,true
+r090,Wok Express 8,South Indian,Chennai,4.9,20,true
+r091,The Curry Leaf 8,Chinese,Bengaluru,3.5,21,true
+r092,Paneer Palace 8,Italian,Mumbai,3.6,22,true
+r093,Biryani House 8,Street Food,Delhi,3.7,23,true
+r094,Cafe Juniper 8,Bengali,Hyderabad,3.8,24,true
+r095,Masala Junction 8,Punjabi,Pune,3.9,25,true
+r096,Little Italy 8,Continental,Chennai,4,26,true
+r097,Meghana's Kitchen 9,North Indian,Bengaluru,4.1,27,true
+r098,Spice Route 9,South Indian,Mumbai,4.2,28,true
+r099,Green Bowl 9,Chinese,Delhi,4.3,29,true
+r100,Urban Tadka 9,Italian,Hyderabad,4.4,30,true
+r101,Dosa Corner 9,Street Food,Pune,4.5,31,true
+r102,Wok Express 9,Bengali,Chennai,4.6,32,true
+r103,The Curry Leaf 9,Punjabi,Bengaluru,4.7,33,false
+r104,Paneer Palace 9,Continental,Mumbai,4.8,34,true
+r105,Biryani House 9,North Indian,Delhi,4.9,35,true
+r106,Cafe Juniper 9,South Indian,Hyderabad,3.5,15,true
+r107,Masala Junction 9,Chinese,Pune,3.6,16,true
+r108,Little Italy 9,Italian,Chennai,3.7,17,true
+r109,Meghana's Kitchen 10,Street Food,Bengaluru,3.8,18,true
+r110,Spice Route 10,Bengali,Mumbai,3.9,19,true
+r111,Green Bowl 10,Punjabi,Delhi,4,20,true
+r112,Urban Tadka 10,Continental,Hyderabad,4.1,21,true
+r113,Dosa Corner 10,North Indian,Pune,4.2,22,true
+r114,Wok Express 10,South Indian,Chennai,4.3,23,true
+r115,The Curry Leaf 10,Chinese,Bengaluru,4.4,24,true
+r116,Paneer Palace 10,Italian,Mumbai,4.5,25,true
+r117,Biryani House 10,Street Food,Delhi,4.6,26,true
+r118,Cafe Juniper 10,Bengali,Hyderabad,4.7,27,true
+r119,Masala Junction 10,Punjabi,Pune,4.8,28,true
+r120,Little Italy 10,Continental,Chennai,4.9,29,false
